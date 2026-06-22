@@ -1,0 +1,24 @@
+{
+  "labels": [
+    {
+      "name": "positive",
+      "description": "INSERT DEFINITION",
+      "keywords": ["INSERT YOUR KEYWORDS"],
+      "guidelines": ["Any initial guidelines you have created for annotating this label"]
+    },
+    {
+      "name": "negative",
+      "description": "INSERT DEFINITION",
+      "keywords": ["INSERT YOUR KEYWORDS"],
+      "guidelines": ["Any initial guidelines you have created for annotating this label"]
+
+    },
+    {
+      "name": "neutral",
+      "description": "INSERT DEFINITION",
+      "keywords": ["INSERT YOUR KEYWORDS"],
+      "guidelines": ["Any initial guidelines you have created for annotating this label"]
+
+    }
+  ]
+}
